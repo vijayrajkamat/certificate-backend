@@ -17,10 +17,10 @@ def send_certificate_email(to_email, name, pdf_path):
     if not from_email:
         raise ValueError("FROM_EMAIL is missing")
 
-    subject = "Your Personal Purpose Card"
+    subject = "Your Personal Compass Card"
 
     body = f"""Hi {name},
-Your Personal Purpose Card is attached! You can take a colour print and pin it at your desk. Will serve as a compass when you are feeling demotivated, unfulfilled or overwhelmed.
+Your Personal Compass Card is attached! You can take a colour print and pin it at your desk. Will serve as a compass when you are feeling demotivated, unfulfilled or overwhelmed.
 
 You can even take a print on 'certificate paper' at your nearest stationery shop for around Rs. 20.
 
