@@ -43,7 +43,7 @@ def generate_pdf(data, submission_id):
 
     output_pdf_path = os.path.join(
         output_dir,
-        f"{submission_id}_Purpose_card_{safe_name}.pdf"
+        f"{submission_id}_Personal_Compass_{safe_name}.pdf"
     )
 
     with sync_playwright() as p:
